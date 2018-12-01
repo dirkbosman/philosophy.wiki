@@ -1,4 +1,4 @@
-**Wiki**
+**Home**
 * [URL](https://github.com/dirkbosman/philosophy/wiki/Home)
 
 **Life**
