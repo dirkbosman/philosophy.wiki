@@ -1,9 +1,9 @@
 **Welcome to the philosophy wiki!**
 
-* [Life](https://github.com/dirkjobosman/my_sonic_pi/wiki/Sonic-Pi-Training)
-* [Entrepreneurship](https://github.com/dirkjobosman/my_sonic_pi/wiki/Sonic-Pi-Training)
-* [Software](https://github.com/dirkjobosman/my_sonic_pi/wiki/Sonic-Pi-Training)
-* [Design](https://github.com/dirkjobosman/my_sonic_pi/wiki/Sonic-Pi-Training)
+* [Life](https://github.com/dirkbosman/philosophy/wiki/Life)
+* [Entrepreneurship](https://github.com/dirkbosman/philosophy/wiki/Entrepreneurship)
+* [Software](https://github.com/dirkbosman/philosophy/wiki/Software)
+* [Design](https://github.com/dirkbosman/philosophy/wiki/Design)
 
 
 
