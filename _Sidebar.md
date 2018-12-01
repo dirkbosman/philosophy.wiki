@@ -1,12 +1,15 @@
 **Wiki**
-* [Home](https://github.com/dirkjobosman/my_sonic_pi/wiki)
+* [Home](https://github.com/dirkbosman/philosophy/wiki/Home)
 
-**Education**
-* [Sonic Pi](https://github.com/dirkjobosman/my_sonic_pi/wiki/Sonic-Pi-Training) 
-* [Ruby](https://github.com/dirkjobosman/my_sonic_pi/wiki/Ruby-Training) 
+**Life**
+* [Home](https://github.com/dirkbosman/philosophy/wiki/Life)
 
-**Resource List**
-* [Artists](https://github.com/dirkjobosman/my_sonic_pi/wiki/Artists)
-* [Scripts, Samples & Synths](https://github.com/dirkjobosman/my_sonic_pi/wiki/Scripts,-Samples-&-Synths)
-* [Free Sounds & Samples](https://github.com/dirkjobosman/my_sonic_pi/wiki/Free-Sounds-&-Samples)
-* [Other Interesting Reads](https://github.com/dirkjobosman/my_sonic_pi/wiki/Other-Interesting-Reads)
+**Entrepreneurship**
+* [Home](https://github.com/dirkbosman/philosophy/wiki/Entrepreneurship)
+
+**Entrepreneurship**
+* [Home](https://github.com/dirkbosman/philosophy/wiki/Software)
+
+**Design**
+* [Home](https://github.com/dirkbosman/philosophy/wiki/Design)
+
