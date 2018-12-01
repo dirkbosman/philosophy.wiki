@@ -14,4 +14,4 @@ Kevin Kelly:
 
 
 Rocket Internet / Bell Ventures
-* Mindmap of building a startup
+* [MVP process](https://github.com/dirkbosman/philosophy/blob/master/entrepreneurship/startup_process.pdf)
