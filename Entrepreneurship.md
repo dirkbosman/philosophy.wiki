@@ -10,8 +10,8 @@ Pieter Levels:
 * 
 
 Kevin Kelly:
-https://kk.org/thetechnium/1000-true-fans/
+* https://kk.org/thetechnium/1000-true-fans/
 
 
-Rocket Internet / 
+Rocket Internet / Bell Ventures
 * Mindmap of building a startup
