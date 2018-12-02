@@ -1,6 +1,5 @@
 # Introduction:
-* Repeatable process like with Rocket Internet's [100 Task Startup](https://github.com/dirkbosman/philosophy/blob/master/startups/rocketinternet/startup_process.pdf)
-* This process was highlighted in Pieter Levels' Makebook / Presentations.
+* This process was highlighted in Pieter Levels' Makebook / Presentations, as well as this [mindnode](https://my.mindnode.com/n5j6aH4qz5itE3tWQpQrvJnWqgZuzXhdpeWuHRUq). It is a repeatable process just like the one highlighted in Rocket Internet's [100 Task Startup](https://github.com/dirkbosman/philosophy/blob/master/startups/rocketinternet/startup_process.pdf). 
 
 # Idea
 Solve your own problems
@@ -217,6 +216,32 @@ Engineered marketing
 
 
 # Monetize
+It is just a hobby if no revenue
+
+Don’t feel guilty about charging
+* your time is valuable, get paid for it
+
+Don’t make free stuff
+* you would be losing money
+* ![Pay Indies](https://github.com/dirkbosman/philosophy/blob/master/startups/nomadlist/indies_are_not_free.png)
+
+Charge early on
+* build with monetisation in mind
+    * work out what ideas are monetizable
+* revenue is validation
+
+Business models
+* affiliate marketing sucks
+* ads
+    * ad networks
+    * hard-coded native ads, sponsorship
+* charge for premium features
+    * recurring fees
+    * double your money every year
+* patronage
+    * ask directly for donations
+
+
 
 
 
