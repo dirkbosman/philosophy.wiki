@@ -92,11 +92,76 @@ Build for future trends
 * be ahead of the curve
 
 
-Launch
+# Launch
+Most important stage
+* getting the idea out into the world
 
-Grow
+Not just a deployment
 
-Monetize
+Direct press and attention to you
+* so people see it
+* only approach relevant journalists
+    * e.g. travel startups -> travel journalists
+    * more likely to be covered
+    * more likely to generate interest
+* make it a personal story
+    * the journey of why the product was created
+* keep journalist emails short
+    * they get hundreds of emails a day
+    * 1-3 sentences
+    * send like 100 emails
+    * it’s fine most won’t respond
+* website posts
+    * don’t just say how amazing it is
+    * just say what it does, authentic and honest
+    * find audiences
+        * traditional forums, especially if targeting a niche
+        * producthunt, tell people about producthunt launch
+            * any mailing list you have
+            * don’t ask to vote
+            * they might upvote if they like it
+        * hackernews post
+            * upvotes in first hour or so determine if it stays up longer
+            * if it stays, people liked it a lot more people see it
+            * big audience
+        * subreddits
+            * big audiences
+            * frontpage subreddits (could be on frontpage of reddit)
+    * get feedback from posts
+        * interact with people posting
+        * reply honestly
+        * implement feedback asap & give feedback about updates
+            * builds excitement and engagement
+            * fix bugs
+            * build features
+
+When ready?
+* when most bugs are gone
+* when basic functionality works
+* when there’s a basic mvp
+* just needs to work
+
+Prepare for launch
+* analytics: keep track of hits
+    * Think about sharing numbers publicly via “/open”-directory
+* email box: 
+    * to send emails later
+    * keep them informed
+    * taking advantage of the hit
+* add feedback form
+    * easy to send a message to you
+    * hear about bugs immediately
+
+Validate
+* numbers of users
+* revenue
+* user drop after launch is normal
+
+
+
+# Grow
+
+# Monetize
 
 
 
