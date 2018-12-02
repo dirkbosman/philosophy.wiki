@@ -1,5 +1,6 @@
 # Introduction:
 * Repeatable process like with Rocket Internet's [100 Task Startup](https://github.com/dirkbosman/philosophy/blob/master/startups/rocketinternet/startup_process.pdf)
+* This process was highlighted in Pieter Levels' Makebook / Presentations.
 
 # Idea
 Solve your own problems
@@ -158,8 +159,62 @@ Validate
 * user drop after launch is normal
 
 
-
 # Grow
+
+Should you continue after launch?
+* scrap it if the launch didn’t work
+
+Organic is best
+* organic is free, no ad costs
+* immediate market feedback
+* not paying for traffic
+* ad costs are not sustainable (unless you are Google!)
+
+Getting new users / re-engaging old users
+* re-launch on new features, every few months, same process
+
+Spin-off features as new products
+* could re-launch same product. just different style/ branding/ story/ purpose
+* if features can live as one unit
+    * take them out and make new product
+    * make new launch
+    * continue the narrative for press
+
+Build in public
+* intrigues people to try the product
+
+Make sharing easy
+* make dynamic pictures on social 
+    * for every page you have
+    * with meta tags
+    * twitter cards
+    * facebook
+
+Re-engage old users
+* web push notifications
+* mailing list
+    * new launches
+    * targeted notifications
+* keep improving the product
+    * retention
+    * get ideas from feedback
+    * scrap unused features, measure engagement 
+    * focus on monetizable features
+
+Engineered marketing
+* not marketing through ads, ads don’t work
+    * less people watching tv
+    * adblock
+* product = marketing
+    * product is good
+    * people want to use it more
+    * people want to share it
+
+* marketing doesn’t work
+    * people don’t want to be “reached”
+    * people want “real” stuff
+
+
 
 # Monetize
 
