@@ -3,19 +3,17 @@
 
 # Idea
 1. Solve your own problems
-  * Because you’re the expert
-  * Easier to figure out what to make
-  * You are the best customer of the product
+* Because you’re the expert
+* Easier to figure out what to make
+* You are the best customer of the product
 
 2. We all have the same ideas
 * we all have the same ideas
-** become a more original person 
-*** travel
-**** with lots of different problems
-*** meet people
-*** experience things
-**** see the world differently
-**** see new cultures
+  ** become a more original person by traveling more
+    *** meet people with lots of different problems
+    *** experience things
+      **** see the world differently
+      **** see new cultures
 * e.g. photo apps, food delivery...
 
 
