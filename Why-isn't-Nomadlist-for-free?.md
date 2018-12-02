@@ -1,6 +1,4 @@
-
-
-Why isn't Nomad List free? [Source](https://nomadlist.com/help)
+**Why isn't Nomad List free?** [Source](https://nomadlist.com/help)
 
 Remember all those cool startups you used that were free but then they were acquired, shut down and now don't exist anymore? It's because free apps don't make money, and therefore can't survive:
 * Someone builds a cool, free product, it gets popular, and that popularity attracts a buyer. The new owner shuts the product down and the founders issue a glowing press release about how excited they are about synergies going forward. They are never heard from again.
@@ -17,7 +15,7 @@ Remember all those cool startups you used that were free but then they were acqu
 * Like a service? Make them charge you or show you ads. If they won't do it, clone them and do it yourself. Soon you'll be the only game in town! 
 
 
-Original Article: Don't Be A Free User [Source](https://web.archive.org/web/20170701063840/https://blog.pinboard.in/2011/12/don_t_be_a_free_user/)
+**Original Article: Don't Be A Free User** [Source](https://web.archive.org/web/20170701063840/https://blog.pinboard.in/2011/12/don_t_be_a_free_user/)
 
 * Were you a big Gowalla fan? Did you like Dodgeball? Did you think Trunk.ly (gasp!) was better than Pinboard? Did you make a lot of contributions to Nextstop? Do you miss Aardvark and EtherPad? Did "I Want Sandy" change your life?
 * These projects are all very different, but the dynamic is the same. Someone builds a cool, free product, it gets popular, and that popularity attracts a buyer. The new owner shuts the product down and the founders issue a glowing press release about how excited they are about synergies going forward. They are never heard from again.
