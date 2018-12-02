@@ -1,23 +1,13 @@
 # Introduction:
 * Repeatable process....
 
-
 # Idea
 1. Solve your own problems
-* Because you’re the expert
-** Test
-* Easier to figure out what to make
-* You are the best customer of the product
+  * Because you’re the expert
+  * Easier to figure out what to make
+  * You are the best customer of the product
+
 2. We all have the same ideas
-3. Work on stuff that’s on the fringe
-4. Do lots of different jobs
-5. Join different subcultures
-6. Start small
-7. Build for future trends
-
-
-
-
 * we all have the same ideas
 ** become a more original person 
 *** travel
@@ -27,6 +17,18 @@
 **** see the world differently
 **** see new cultures
 * e.g. photo apps, food delivery...
+
+
+3. Work on stuff that’s on the fringe
+4. Do lots of different jobs
+5. Join different subcultures
+6. Start small
+7. Build for future trends
+
+
+
+
+
 
 
 
