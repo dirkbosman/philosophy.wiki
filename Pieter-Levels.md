@@ -9,8 +9,7 @@ Remember all those cool startups you used that were free but then they were acqu
 * If every additional user is putting money in the developers' pockets, then you're less likely to see the site disappear overnight. If every new user is costing the developers money, and the site is really taking off, then get ready to read about those synergies.
 * To illustrate, I have prepared this handy chart:
 
-![Pay Indies](https://github.com/dirkbosman/philosophy/blob/master/startups/nomadlist/pay_indies.png)
-
+![Pay Indies](https://github.com/dirkbosman/philosophy/blob/master/startups/nomadlist/indies_are_not_free.png)
 
     	Free 	Paid
     Stagnant	losing money	making money
