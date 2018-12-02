@@ -15,4 +15,4 @@ Kevin Kelly:
 
 
 Rocket Internet / Bell Ventures
-* [MVP process](https://github.com/dirkbosman/philosophy/blob/master/entrepreneurship/startup_process.pdf)
+* [MVP process](https://github.com/dirkbosman/philosophy/blob/master/startups/rocketinternet/startup_process.pdf)
