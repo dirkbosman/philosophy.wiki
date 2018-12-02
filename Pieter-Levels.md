@@ -3,16 +3,15 @@
 Why isn't Nomad List free? [Source](https://nomadlist.com/help)
 
 Remember all those cool startups you used that were free but then they were acquired, shut down and now don't exist anymore? It's because free apps don't make money, and therefore can't survive:
+* Someone builds a cool, free product, it gets popular, and that popularity attracts a buyer. The new owner shuts the product down and the founders issue a glowing press release about how excited they are about synergies going forward. They are never heard from again.
+* Whether or not this is done in good faith, in practice this kind of 'exit event' is a pump-and-dump scheme. The very popularity that attracts a buyer also makes the project financially unsustainable. The owners cash out, the acquirer gets some good engineers, and the users get screwed.
+* To avoid this problem, avoid mom-and-pop projects that don't take your money! You might call this the anti-free-software movement.
+* If every additional user is putting money in the developers' pockets, then you're less likely to see the site disappear overnight. If every new user is costing the developers money, and the site is really taking off, then get ready to read about those synergies.
+* To illustrate, I have prepared this handy chart:
 
-    Someone builds a cool, free product, it gets popular, and that popularity attracts a buyer. The new owner shuts the product down and the founders issue a glowing press release about how excited they are about synergies going forward. They are never heard from again.
+![Pay Indies](https://github.com/dirkbosman/philosophy/blob/master/startups/nomadlist/pay_indies.png)
 
-    Whether or not this is done in good faith, in practice this kind of 'exit event' is a pump-and-dump scheme. The very popularity that attracts a buyer also makes the project financially unsustainable. The owners cash out, the acquirer gets some good engineers, and the users get screwed.
 
-    To avoid this problem, avoid mom-and-pop projects that don't take your money! You might call this the anti-free-software movement.
-
-    If every additional user is putting money in the developers' pockets, then you're less likely to see the site disappear overnight. If every new user is costing the developers money, and the site is really taking off, then get ready to read about those synergies.
-
-    To illustrate, I have prepared this handy chart:
     	Free 	Paid
     Stagnant	losing money	making money
     Growing	losing more money	making more money
