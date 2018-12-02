@@ -4,6 +4,7 @@ David Heinemeier Hansson:
 
 Pieter Levels:
 * Mindmap Flowchart of building a startup (will add later)
+* [Why is Nomadlist not for free?](https://github.com/dirkbosman/philosophy/wiki/Why-isn't-Nomadlist-for-free)
 * https://levels.io/how-i-build-my-minimum-viable-products/
 * https://coastery.com/blog/how-pieter-levels-works/
 * https://levels.io/12-startups-12-months/
