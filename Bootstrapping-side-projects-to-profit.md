@@ -1,9 +1,11 @@
-Repeatable process....
+# Introduction:
+* Repeatable process....
 
 
-Idea
+# Idea
 1. Solve your own problems
 * Because you’re the expert
+** Test
 * Easier to figure out what to make
 * You are the best customer of the product
 2. We all have the same ideas
