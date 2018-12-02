@@ -4,8 +4,8 @@
 **Life**
 * [URL](https://github.com/dirkbosman/philosophy/wiki/Life)
 
-**Entrepreneurship**
-* [URL](https://github.com/dirkbosman/philosophy/wiki/Entrepreneurship)
+**Startups**
+* [URL](https://github.com/dirkbosman/philosophy/wiki/Startups)
 
 **Software**
 * [URL](https://github.com/dirkbosman/philosophy/wiki/Software)
